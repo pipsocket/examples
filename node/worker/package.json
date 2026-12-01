@@ -12,8 +12,8 @@
     "pipsocket": "0.1.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261110.1",
-    "typescript": "5.9.3",
-    "wrangler": "4.159.0"
+    "@cloudflare/workers-types": "5.20261127.1",
+    "typescript": "7.0.2",
+    "wrangler": "4.169.0"
   }
 }
