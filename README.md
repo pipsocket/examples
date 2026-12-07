@@ -1,5 +1,11 @@
 # Pipsocket examples
 
+> **Pipsocket has rebranded to [Brokersocket](https://brokersocket.com).**
+> This repository is deprecated and no longer maintained. Please use the new official examples repository instead:
+> - New examples repository: https://github.com/brokersocket/brokersocket-examples
+> - Website: https://brokersocket.com
+> - Docs & SDKs: https://docs.brokersocket.com/sdks
+
 Small projects that run as they are, using the [Python](https://github.com/pipsocket/pipsocket-python) and [TypeScript](https://github.com/pipsocket/pipsocket-node) clients for the Pipsocket API: REST and WebSocket access to MetaTrader 5 accounts hosted by Pipsocket.
 
 **Use a demo account.** The examples that trade refuse to run unless the account's trade mode is `demo` and it is a hedging account. They are written to be copied into your own code, so they show the parts that keep a real account safe too.
